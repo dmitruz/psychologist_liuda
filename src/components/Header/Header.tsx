@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './Header.scss';
 import '../MobileMenu/MobileMenu.scss';
+// TODO: replace with the real logo file (svg/png) in ../images
 import logo from '../images/phone-call.svg';
 import burgerMenu from '../images/burger-simple.svg';
 import burgerSimple from '../images/burger-menu-right-svgrepo-com.svg';
@@ -25,8 +26,8 @@ export const Header = () => {
 
             <nav className="header__navigation">
 
-                <a href="home" className="logo">
-                    <img src={logo} alt="logoImg" className="logo__img" />
+                <a href="#home" className="logo">
+                    <img src={logo} alt="Басс Людмила — психологиня" className="logo__img" />
                 </a>
 
 

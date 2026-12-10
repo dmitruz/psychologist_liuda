@@ -167,8 +167,13 @@ export const MyServices = () => {
             </section>
 
             {isModalOpen && (
-                <div className="modal-overlay">
-                    <div className="modal-content">
+                <div className="modal-overlay" onClick={handleCloseModal}>
+                    <div
+                        className="modal-content"
+                        role="dialog"
+                        aria-modal="true"
+                        onClick={(e) => e.stopPropagation()}
+                    >
                         <ContactForm handleCloseMenu={handleCloseModal} />
                     </div>
                 </div>
